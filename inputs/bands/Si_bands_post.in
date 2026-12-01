@@ -1,0 +1,5 @@
+&BANDS
+    prefix = 'Si_scf_optimized'
+    outdir = './outputs/tmp/bands/'
+    filband = './outputs/bands/Si_bands.dat'
+/

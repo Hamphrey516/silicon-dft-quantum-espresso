@@ -1,0 +1,38 @@
+
+&CONTROL
+    calculation = 'nscf'
+    prefix = 'Si_scf_optimized'
+    pseudo_dir = './pseudo/'
+    outdir = './outputs/tmp/nscf/'
+    verbosity = 'high'
+/
+
+&SYSTEM
+    ibrav = 0
+    nat = 2
+    ntyp = 1
+    ecutwfc = 40
+    ecutrho = 160
+    input_dft = 'PBE'
+    nbnd = 8
+    occupations = 'fixed'
+/
+
+&ELECTRONS
+    startingpot = 'file'
+    startingwfc = 'atomic+random'
+/
+ATOMIC_SPECIES
+Si 28.0855 Si.upf
+
+CELL_PARAMETERS angstrom
+0.000000000  2.734409822  2.734409822
+2.734409822  0.000000000  2.734409822
+2.734409822  2.734409822  0.000000000
+
+ATOMIC_POSITIONS crystal
+Si  0.0000000000  0.0000000000  0.0000000000
+Si  0.2500000000  0.2500000000  0.2500000000
+
+K_POINTS automatic
+10 10 10 0 0 0

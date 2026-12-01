@@ -1,0 +1,7 @@
+&DOS
+    prefix = 'Si_scf_optimized'
+    outdir = './outputs/tmp/nscf/'
+    fildos = './outputs/dos/Si_dos_005.dat'
+    DeltaE = 0.01
+    degauss = 0.003675
+/

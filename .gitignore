@@ -1,0 +1,24 @@
+# Quantum ESPRESSO temporary and scratch data
+outputs/tmp/
+*.wfc
+*.wfc*
+*.igk*
+*.mix*
+*.restart*
+*.save/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~
